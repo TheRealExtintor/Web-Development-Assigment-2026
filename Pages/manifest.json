@@ -1,0 +1,37 @@
+{
+    "name": "Portofolio",
+    "short_name": "Portofolio",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#FFE9D2",
+    "theme_color": "green",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "../Media/icons/pixel-art-drawing-48x48.png",
+            "type": "image/png",
+            "sizes": "48x48" 
+        },
+        {
+            "src": "../Media/icons/pixel-art-drawing-64x64.png",
+            "type": "image/png",
+            "sizes": "64x64" 
+        },
+        {
+            "src": "../Media/icons/pixel-art-drawing-128x128.png",
+            "type": "image/png",
+            "sizes": "128x128" 
+        },
+        {
+            "src": "../Media/icons/pixel-art-drawing-192x192.png",
+            "type": "image/png",
+            "sizes": "192x192" 
+        },
+        {
+            "src": "../Media/icons/pixel-art-drawing-512x512.png",
+            "type": "image/png",
+            "sizes": "512x512" 
+        }
+    ]
+
+}
